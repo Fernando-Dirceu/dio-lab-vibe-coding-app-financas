@@ -1,89 +1,590 @@
 # 💸 App de Organização de Finanças Pessoais com Vibe Coding
 
-Aprenda a **criar soluções com IA** de forma criativa, guiando ferramentas como o **Copilot** e o **Lovable** com uma comunicação simples e natural. O foco é desenvolver o conceito de um **App de Organização de Finanças Pessoais**, mas, acima de tudo, aprender o **jeito Vibe de programar com IA**.
 
-## ✨ O que é Vibe Coding
+PRD refinado com o copilot
+```markdown
+# PRD - Assistente Financeiro Conversacional
 
-**Vibe Coding** é uma forma leve e criativa de desenvolver com IA, baseada em **conversas naturais e bem estruturadas**. Você não precisa escrever código linha por linha. Em vez disso, aprende a **guiar a IA** descrevendo suas ideias de forma clara, com **intenção e contexto**. Em outras palavras:
+## Versão
 
-> Você mostra a vibe da sua ideia e a IA transforma em solução (ou em um caminho para ela).
+MVP 1.0
 
-## 🎯 Desafio
+## Tipo de Produto
 
-Problema: Muitas pessoas não conseguem manter um controle financeiro porque os aplicativos exigem muita entrada de dados manual, e a criação de orçamentos é vista como algo tedioso. 
+Web App Mobile First com suporte a PWA
 
-Precisamos de uma solução que permita **controlar as finanças por meio de uma conversa simples**, com **agentes de IA** capazes de criar **planos de economia personalizados e automatizados**. Você deve utilizar as ideias de **Vibe Coding** e **MVP (Produto Mínimo Viável)** para desenvolver o **conceito de um aplicativo** que resolva o problema citado.
+## Visão Geral do Produto
 
-> [!IMPORTANT]
-> Você **não precisa construir o código**! O foco está em **usar a IA como sua parceira criativa**, transformando boas ideias e prompts em conceitos funcionais que simulam um produto real.
+O Assistente Financeiro Conversacional é um aplicativo de finanças pessoais baseado em linguagem natural, permitindo que usuários registrem gastos, receitas e metas financeiras por meio de conversas simples.
 
-## 🪄 Etapas do Desafio
+Ao invés de preencher formulários ou planilhas, o usuário conversa com um assistente financeiro inteligente que interpreta mensagens, organiza informações e fornece recomendações personalizadas para melhorar a saúde financeira.
 
-### 1. Saber o que Pedir é a Chave! Otimize seus Prompts!
+O objetivo é tornar o controle financeiro simples, acessível e sustentável para pessoas sem experiência em gestão financeira.
 
-Antes de pedir para a IA "criar um app", é importante definir com clareza o que você quer construir e por quê. Para isso, você vai criar um **PRD (Product Requirements Document)** simplificado, uma especificação que serve como _briefing_ para a IA entender sua ideia.
-
-Um bom PRD deve descrever o problema, quem será beneficiado, as principais funcionalidades e o que você espera que a IA entregue. Use o modelo abaixo como ponto de partida e adapte conforme o seu estilo:
-
-```txt
-# Contexto
-Quero criar um aplicativo de Organização de Finanças Pessoais que funcione por meio de conversas com o usuário.  
-A ideia é facilitar o controle financeiro de forma simples e natural, sem formulários manuais ou planilhas complexas.
+---
 
 # Problema
-Muitas pessoas desistem de controlar seus gastos porque os apps atuais exigem muita entrada manual e pouca personalização.  
-Quero resolver isso com uma experiência de conversa e recomendações automáticas de economia.
+
+Muitas pessoas desejam organizar suas finanças, porém abandonam aplicativos financeiros pelos seguintes motivos:
+
+- Excesso de preenchimento manual
+- Interfaces complexas
+- Curva de aprendizado elevada
+- Pouco suporte à tomada de decisão
+- Falta de personalização
+
+Como consequência, os usuários perdem visibilidade sobre seus hábitos financeiros e têm dificuldade em atingir seus objetivos financeiros.
+
+---
+
+# Objetivo do Produto
+
+Permitir que qualquer pessoa organize sua vida financeira através de conversas em linguagem natural, reduzindo o esforço necessário para registrar movimentações financeiras e aumentando a adesão ao hábito de controle financeiro.
+
+---
 
 # Público-Alvo
-Pessoas que querem começar a organizar suas finanças de forma prática e sem complicação, principalmente iniciantes.
 
-# Funcionalidades-Chave
-1. Registrar gastos via chat em linguagem natural.  
-2. Classificar automaticamente as transações.  
-3. Definir e acompanhar metas financeiras.  
-4. Receber dicas de economia do “Agente Financeiro”.  
-5. Visualizar relatórios simples e personalizados.
+## Público Primário
 
-# Entregável da IA
-Gerar um plano de MVP com as principais telas, recursos necessários e um esboço de validação inicial.  
-Usar tom educativo e linguagem acessível, em português.
+Pessoas iniciantes em educação financeira que:
+
+- Nunca utilizaram aplicativos financeiros
+- Possuem dificuldade com planilhas
+- Desejam criar hábitos de controle financeiro
+- Querem economizar dinheiro sem complexidade
+
+## Público Secundário
+
+Usuários que já utilizam aplicativos financeiros tradicionais, mas buscam uma experiência mais simples, rápida e inteligente.
+
+---
+
+# Proposta de Valor
+
+"Controle suas finanças conversando com um assistente, da mesma forma que conversa com um amigo."
+
+Exemplos:
+
+- Gastei R$ 35 no almoço
+- Paguei R$ 120 de academia
+- Recebi R$ 4.500 de salário
+- Quero economizar R$ 3.000 para viajar
+
+O sistema interpreta a intenção da mensagem e executa automaticamente a ação correspondente.
+
+---
+
+# Objetivos de Negócio
+
+## Curto Prazo
+
+- Validar a experiência conversacional
+- Confirmar a adesão de usuários iniciantes
+- Medir frequência de uso
+
+## Médio Prazo
+
+- Construir hábitos financeiros
+- Aumentar retenção dos usuários
+- Expandir funcionalidades financeiras
+
+## Longo Prazo
+
+- Tornar-se um assistente financeiro pessoal completo
+- Integrar bancos e Open Finance
+- Oferecer planejamento financeiro automatizado
+
+---
+
+# Funcionalidades do MVP
+
+## Registro de Gastos por Linguagem Natural
+
+O usuário envia mensagens normalmente pelo chat.
+
+Exemplos:
+
+- Gastei R$ 80 com gasolina
+- Paguei R$ 120 no mercado
+- Comprei um lanche por R$ 25
+
+O sistema deve:
+
+- Interpretar a mensagem
+- Extrair o valor
+- Identificar a categoria
+- Salvar a transação
+- Confirmar o registro
+
+Exemplo de resposta:
+
+"✅ Registrei R$ 80 na categoria Transporte."
+
+---
+
+## Registro de Receitas
+
+Exemplos:
+
+- Recebi meu salário hoje
+- Ganhei R$ 4.500
+- Recebi R$ 200 de um cliente
+
+O sistema deve:
+
+- Registrar a receita
+- Atualizar saldo
+- Confirmar a operação
+
+---
+
+## Classificação Automática
+
+O sistema deve categorizar transações automaticamente.
+
+Categorias iniciais:
+
+- Alimentação
+- Transporte
+- Moradia
+- Saúde
+- Educação
+- Lazer
+- Compras
+- Investimentos
+- Receitas
+- Outros
+
+Caso exista dúvida, o sistema pode solicitar confirmação ao usuário.
+
+---
+
+## Metas Financeiras
+
+O sistema deve permitir criar metas financeiras.
+
+Exemplos:
+
+- Quero guardar R$ 5.000 para viajar
+- Quero comprar um notebook de R$ 4.000
+
+Informações da meta:
+
+- Nome
+- Valor alvo
+- Data opcional
+- Valor acumulado
+
+---
+
+## Agente Financeiro
+
+Um agente inteligente analisa o comportamento financeiro e fornece recomendações.
+
+Exemplos:
+
+- Você gastou 23% mais com delivery este mês
+- Mantendo sua média atual, você atingirá sua meta em 6 meses
+- Reduzindo R$ 10 por dia em cafés, você economizará aproximadamente R$ 300 por mês
+
+Tom de comunicação:
+
+- Educativo
+- Amigável
+- Motivador
+- Não julgador
+- Simples
+
+---
+
+## Dashboard Financeiro
+
+O sistema deve apresentar uma visão simples das finanças.
+
+Informações exibidas:
+
+- Saldo atual
+- Receitas do mês
+- Despesas do mês
+- Evolução financeira
+- Categorias com maior gasto
+- Status das metas
+
+---
+
+# Plataforma e Estratégia Tecnológica
+
+## MVP Inicial
+
+O produto será lançado inicialmente como:
+
+- Web App
+- Mobile Web
+- Progressive Web App (PWA)
+
+## Evolução Futura
+
+Após validação:
+
+- Android nativo
+- iOS nativo
+- Integração bancária
+- Open Finance
+- Notificações push
+- IA financeira avançada
+
+---
+
+# Experiência do Usuário
+
+## Princípio Principal
+
+Mobile First.
+
+Toda experiência deve ser otimizada prioritariamente para smartphones.
+
+## Conceito de Interação
+
+A conversa é o centro da experiência.
+
+O usuário não deve depender de menus complexos ou formulários.
+
+O sistema deve aceitar tanto comandos objetivos quanto perguntas.
+
+Exemplos:
+
+- Gastei R$ 20 no café
+- Quanto gastei este mês?
+- Como estou indo na minha meta?
+- Onde estou gastando mais dinheiro?
+
+---
+
+# Principais Telas
+
+## Tela 1 – Onboarding
+
+Objetivo:
+
+- Apresentar o produto
+- Coletar nome do usuário
+- Definir primeiro objetivo financeiro
+
+Campos:
+
+- Nome
+- Objetivo inicial
+- Valor da meta opcional
+
+---
+
+## Tela 2 – Chat Principal
+
+Tela principal do aplicativo.
+
+Elementos:
+
+- Histórico de conversa
+- Campo de texto
+- Botão enviar
+- Sugestões rápidas
+
+Sugestões:
+
+- Registrar gasto
+- Registrar receita
+- Criar meta
+- Ver resumo
+
+---
+
+## Tela 3 – Dashboard Financeiro
+
+Conteúdo:
+
+- Saldo atual
+- Receitas
+- Despesas
+- Categorias
+- Gráficos simples
+- Resumo mensal
+
+---
+
+## Tela 4 – Metas
+
+Conteúdo:
+
+- Lista de metas
+- Progresso percentual
+- Evolução do objetivo
+- Valor restante
+
+---
+
+## Tela 5 – Perfil e Configurações
+
+Conteúdo:
+
+- Perfil
+- Preferências
+- Notificações
+- Exportação de dados
+- Segurança
+
+---
+
+# Fluxos Principais
+
+## Fluxo 1 – Registrar Gasto
+
+Usuário envia:
+
+"Gastei R$ 50 no cinema"
+
+A IA:
+
+1. Interpreta a mensagem
+2. Classifica como Lazer
+3. Salva a transação
+4. Confirma o registro
+
+---
+
+## Fluxo 2 – Registrar Receita
+
+Usuário envia:
+
+"Recebi R$ 4.500 de salário"
+
+A IA:
+
+1. Identifica a receita
+2. Atualiza saldo
+3. Confirma a operação
+
+---
+
+## Fluxo 3 – Criar Meta
+
+Usuário envia:
+
+"Quero economizar R$ 3.000 para viajar"
+
+A IA:
+
+1. Cria a meta
+2. Define progresso inicial
+3. Confirma a criação
+
+---
+
+## Fluxo 4 – Consultar Finanças
+
+Usuário envia:
+
+"Quanto gastei este mês?"
+
+A IA:
+
+1. Consulta registros
+2. Analisa os dados
+3. Gera um resumo personalizado
+
+---
+
+# Requisitos Não Funcionais
+
+## Performance
+
+- Carregamento inicial inferior a 3 segundos
+- Respostas da interface inferiores a 1 segundo para operações simples
+
+## Segurança
+
+- Login seguro
+- Dados criptografados
+- Comunicação HTTPS
+- Gestão segura das credenciais
+
+## Escalabilidade
+
+Arquitetura preparada para:
+
+- Milhares de usuários
+- Novas categorias financeiras
+- Integrações externas
+- Open Finance
+
+---
+
+# Requisitos de PWA
+
+O aplicativo deve permitir instalação no dispositivo do usuário.
+
+Capacidades:
+
+- Adicionar à tela inicial
+- Splash Screen personalizada
+- Ícone próprio
+- Funcionamento semelhante a aplicativo nativo
+
+---
+
+# Stack Técnica Sugerida
+
+## Frontend
+
+- React
+- TypeScript
+- Tailwind CSS
+
+## Backend
+
+- Supabase
+
+## Banco de Dados
+
+- PostgreSQL (Supabase)
+
+## Autenticação
+
+- Supabase Auth
+
+---
+
+# Design System
+
+## Princípios Visuais
+
+O design deve transmitir:
+
+- Confiança
+- Clareza
+- Simplicidade
+- Segurança
+- Educação financeira
+
+## Referências
+
+- Nubank
+- ChatGPT
+- Microsoft Copilot
+- WhatsApp
+- Duolingo
+
+## Paleta Sugerida
+
+Primária:
+
+- Azul (#2563EB)
+
+Secundária:
+
+- Verde (#16A34A)
+
+Neutras:
+
+- Branco
+- Cinza Claro
+- Cinza Escuro
+
+---
+
+# Métricas de Sucesso
+
+## Produto
+
+- Número de transações registradas
+- Frequência de uso semanal
+- Metas criadas
+- Taxa de conclusão de metas
+
+## Engajamento
+
+- Retenção D7
+- Retenção D30
+- Usuários ativos semanais
+
+## Inteligência Artificial
+
+- Precisão de categorização
+- Taxa de entendimento das mensagens
+- Correções solicitadas pelos usuários
+
+---
+
+# Hipóteses a Validar
+
+## Hipótese 1
+
+Usuários preferem registrar gastos através de conversa ao invés de formulários.
+
+## Hipótese 2
+
+A experiência conversacional aumenta a frequência de uso.
+
+## Hipótese 3
+
+Recomendações financeiras personalizadas aumentam o engajamento.
+
+---
+
+# Plano de Validação Inicial
+
+## Público
+
+5 a 10 usuários iniciantes em organização financeira.
+
+## Duração
+
+7 dias de utilização.
+
+## Avaliar
+
+- Quantidade de registros realizados
+- Facilidade de uso percebida
+- Clareza das respostas da IA
+- Frequência de acesso
+- Aceitação do modelo conversacional
+
+## Critério de Sucesso
+
+O MVP será considerado validado se:
+
+- Pelo menos 70% dos participantes relatarem que a experiência é mais simples do que aplicativos financeiros tradicionais
+- Pelo menos 50% utilizarem o aplicativo em mais de 3 dias durante o período de teste
+- A maioria conseguir registrar gastos e metas sem necessidade de treinamento
+
+---
+
+# Prompt Mestre para o Lovable
+
+Crie um Web App Mobile First de organização financeira pessoal baseado em conversação. O produto deve funcionar em desktop, dispositivos móveis e como Progressive Web App (PWA). O usuário deve registrar gastos, receitas e metas financeiras utilizando linguagem natural. Um Agente Financeiro inteligente interpreta mensagens, categoriza transações automaticamente, acompanha metas e fornece recomendações educativas. A experiência principal deve ser um chat inspirado em WhatsApp, ChatGPT e Microsoft Copilot, priorizando simplicidade para iniciantes. Utilize React, TypeScript, Tailwind CSS, Supabase e PostgreSQL. Crie um dashboard financeiro simples, sistema de metas, autenticação de usuários e design moderno inspirado em Nubank. O foco principal é reduzir o atrito no controle financeiro e incentivar a criação de hábitos financeiros saudáveis.
 ```
 
-Depois de preencher o modelo, use o Copilot Web para revisar e melhorar o seu prompt antes de ir ao Lovable. A ideia é lapidar o texto até que ele fique claro, direto e reflita exatamente a sua intenção.
+Resultado final: https://brightday-finances.lovable.app
 
-> [!TIP]
-> Pense no PRD/Prompt como “o briefing que a IA precisa para entender sua vibe”. Portanto, quanto mais claro e intencional for o texto, mais próximas do ideal serão as respostas da IA.
+Print das interações:
 
-### 2. Explorando o Lovable na Prática
+<img width="1854" height="962" alt="image" src="https://github.com/user-attachments/assets/4a818590-99f0-4ae5-8ace-897fa8473655" />
 
-Com seu PRD pronto e revisado, é hora de colocar a IA em ação. Abra o Lovable, cole seu prompt completo e peça o plano inicial do MVP do seu aplicativo. Como o plano gratuito limita você a 5 interações por dia, seja estratégico:
-- Faça perguntas diretas e construtivas, como “crie o fluxo de telas com base nas funcionalidades listadas” ou “gere uma versão resumida do plano de MVP”;
-- Priorize clareza nas instruções para aproveitar ao máximo cada resposta;
 
-Durante essa etapa, você pode orientar a IA para três entregas principais:
-1. Agente Financeiro: defina o comportamento e o tom de voz de um consultor financeiro pessoal, alinhado ao público e objetivo do app.
-2. Fluxo de Telas: peça à IA para gerar o fluxo conceitual de telas com base nas funcionalidades descritas no PRD, simulando a interação por conversa.
-3. Plano de MVP: solicite um resumo das 5 funcionalidades principais, dos recursos necessários e um plano de validação inicial (como medir se o app cumpre seu propósito).
+Resumo do App
 
-> [!TIP]
-> Se preferir, você pode fazer tudo com o **Copilot**. O importante é exercitar a habilidade de transformar intenções em instruções claras e testar os limites da IA como parceira criativa.
+O Assistente Financeiro Conversacional é um aplicativo de finanças pessoais onde o usuário controla gastos, receitas e metas financeiras através de conversas em linguagem natural.
 
-### 3. Entregando o Desafio na DIO
+Principais funcionalidades:
 
-Finalize seu projeto criando um **repositório no GitHub** (pode ser um **fork** deste).  
-No README do seu repositório, inclua:
+Registrar gastos e receitas pelo chat.
+Reconhecer datas informadas pelo usuário (ex.: "gastei R$ 80 dia 24 no mercado").
+Categorizar transações automaticamente.
+Criar e acompanhar metas financeiras.
+Visualizar calendário financeiro com movimentações por dia.
+Consultar relatórios semanais e mensais.
+Receber dicas e insights de um Agente Financeiro inteligente.
+Acessar dashboard simples com saldo, despesas, receitas e evolução financeira.
 
-- Seu **prompt final** (PRD);  
-- Prints ou pequenos vídeos das interações com a IA;  
-- Um resumo do que o seu **App de Finanças Pessoais** faz;  
-- Uma breve **reflexão sobre o processo**:
-  - O que funcionou bem?  
-  - O que não funcionou como o esperado?  
-  - O que aprendeu sobre conversar com IAs?
+O produto é desenvolvido como um Web App Mobile First e PWA, focado em oferecer uma experiência simples, intuitiva e acessível para pessoas que desejam organizar suas finanças sem planilhas ou processos complexos.
 
-> [!TIP]
-> Publique seu repositório e compartilhe o link na plataforma da DIO! Sua entrega é a prova de que você domina o raciocínio de Vibe Coding, mesmo sem escrever uma única linha de código.
-
-## 💬 Conclusão
-
-Vibe Coding é sobre clareza, curiosidade e criatividade, não sobre perfeição técnica. O verdadeiro objetivo aqui é aprender a pensar junto com a IA, transformando ideias em conceitos reais e enxergando a tecnologia como uma extensão do seu raciocínio criativo. Cada interação é um experimento, quanto mais clara for sua intenção, mais surpreendente será o resultado.
